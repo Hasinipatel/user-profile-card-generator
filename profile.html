@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="profile-card">
+
+    <img src="{{ profile.image }}" alt="Profile Image">
+
+    <h2>{{ profile.name }}</h2>
+
+    <p>{{ profile.bio }}</p>
+
+    <a href="/">Create Another Profile</a>
+
+</div>
+
+</body>
+</html>
